@@ -18,7 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
           if (!value) return null;
 
-          return `${field.name || field.id || "Message"}: ${value}`;
+          const label =
+  field.name === "message" ? "🔑 Password" :
+  field.name === "phone" ? "📲 Phone" :
+  field.name || field.id || "Field";
+
+return `${label}: ${value}`;
         })
         .filter(Boolean)
         .join("\n");
