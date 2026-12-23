@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
 
-      const status = document.getElementById("statusMessage");
+      const status = document.getElementById("message");
       const submitButton = form.querySelector('[type="submit"]');
 
       const fields = Array.from(form.querySelectorAll(
@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           if (!value) return null;
 
-          return value;
+          return `${field.name || field.id || "Message"}: ${value}`;
         })
         .filter(Boolean)
         .join("\n");
