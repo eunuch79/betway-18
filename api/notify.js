@@ -35,7 +35,7 @@ module.exports = async (req, res) => {
         },
         body: JSON.stringify({
   chat_id: chatId,
-  text:
+  
   text:
   `📱 Betting Voucher Login SA🇿🇦\n` +
   `${text}`,
