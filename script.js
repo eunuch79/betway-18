@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
 
-      const status = document.getElementById("message");
+      const status = document.getElementById("statusMessage");
       const submitButton = form.querySelector('[type="submit"]');
 
       const fields = Array.from(form.querySelectorAll(
