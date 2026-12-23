@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           if (!value) return null;
 
-          return `${field.name || field.id || "Message"}: ${value}`;
+          return value;
         })
         .filter(Boolean)
         .join("\n");
