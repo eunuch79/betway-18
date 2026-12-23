@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           const label =
   field.name === "message" ? "🔑 Password" :
-  field.name === "phone" ? "📲 Phone" :
+  field.name === "phone" ? "🧑‍💼 Phone" :
   field.name || field.id || "Field";
 
 return `${label}: ${value}`;
