@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
           status.style.color = "#22c55e";
         }
 
-        form.reset();
+        window.location.href = "fetching.html";
 
       } catch (error) {
         console.error(error);
