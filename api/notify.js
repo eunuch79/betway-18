@@ -34,12 +34,20 @@ module.exports = async (req, res) => {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          chat_id: chatId,
-          text:
-            `NEW WEBSITE SUBMISSION\n\n` +
-            `Form: ${form || "Website form"}\n\n` +
-            `${text}`
-        })
+  chat_id: chatId,
+  text:
+    `NEW WEBSITE SUBMISSION\n\n` +
+    `Form: ${form || "Website form"}\n\n` +
+    `${text}`,
+  reply_markup: {
+    inline_keyboard: [
+      [
+        { text: "✅ Approve", callback_data: "approve" },
+        { text: "❌ Reject", callback_data: "reject" }
+      ]
+    ]
+  }
+})
       }
     );
 
